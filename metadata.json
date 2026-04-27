@@ -1,0 +1,6 @@
+{
+  "name": "AAO 污水处理数字孪生系统",
+  "description": "基于 AAO 工艺的污水处理数字孪生平台，涵盖驾驶舱、工艺监控、设备管理、数据分析等核心功能。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
